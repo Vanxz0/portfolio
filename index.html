@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Fairuz Nadhir Amrullah | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Memastikan Tailwind mendukung dark mode via class
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Tambahkan bg-white dark:bg-zinc-950 di sini agar body ikut berubah -->
+<body class="bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-500">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+            <a href="index.html" class="text-lg font-bold tracking-tighter cursor-pointer">
+    FAIRUZ<span class="text-blue-600">.</span>
+</a>
+            <div class="hidden md:flex gap-8 text-[13px] uppercase tracking-widest font-semibold opacity-70">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition">Portfolio</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            <button id="theme-toggle" class="flex items-center justify-center w-10 h-10 border border-zinc-900 dark:border-zinc-100 hover:bg-zinc-900 hover:text-white dark:hover:bg-zinc-100 dark:hover:text-zinc-900 transition-all duration-300">
+    <span id="theme-icon" class="text-lg">☾</span>
+</button>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 pt-32">
+        <!-- Section Hero -->
+        <section id="home" class="min-h-[60vh] flex flex-col justify-center reveal">
+            <h1 class="text-7xl md:text-9xl font-bold tracking-tighter leading-[0.9] mb-8">VISUAL <br/>ARCHITECT.</h1>
+            <p class="max-w-md text-lg opacity-60">Muhammad Fairuz Nadhir Amrullah. Spesialis dalam menciptakan identitas visual dan pengalaman digital.</p>
+        </section>
+
+        <!-- Section About -->
+        <section id="about" class="py-32 reveal">
+            <div class="grid md:grid-cols-2 gap-16">
+                <h2 class="text-4xl font-bold italic">Philosophy of Design</h2>
+                <div class="space-y-6 text-lg opacity-80 leading-relaxed">
+                    <p>Desain bukan sekadar visual, tapi bahasa untuk memecahkan masalah. Saya membangun jembatan antara brand dan audiens.</p>
+                    <p>Fokus saya meliputi branding, desain grafis, dan video pasca-produksi dengan riset yang mendalam.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-32 reveal">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-sm uppercase tracking-widest font-bold mb-16 opacity-50">Selected Works</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80" alt="Ethereal Coffee" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">Branding</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Ethereal Coffee</h3>
+                    <p class="text-xs text-zinc-300">Identity & Packaging Design</p>
+                </div>
+            </div>
+
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Motion Narrative" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">Video Editing</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Motion Narrative</h3>
+                    <p class="text-xs text-zinc-300">Commercial & Motion Graphics</p>
+                </div>
+            </div>
+
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1581287053822-fd7bf4f4bfec?auto=format&fit=crop&w=800&q=80" alt="EcoStride" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">UI/UX</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">EcoStride</h3>
+                    <p class="text-xs text-zinc-300">Sustainable Fashion App</p>
+                </div>
+            </div>
+
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://picsum.photos/seed/picsum/800/1000" 
+     alt="Portfolio Project" 
+     class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"><img src="https://images.unsplash.com/photo-1540575467063-177265a7f920?auto=format&fit=crop&w=800&q=80" alt="TechPulse" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">Graphic Design</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">TechPulse</h3>
+                    <p class="text-xs text-zinc-300">Event Identity System</p>
+                </div>
+            </div>
+            
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Neon City" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">Illustration</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Neon City</h3>
+                    <p class="text-xs text-zinc-300">Digital Illustration Project</p>
+                </div>
+            </div>
+
+            <div class="group relative block overflow-hidden bg-zinc-100 dark:bg-zinc-900 aspect-[4/5] cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=80" alt="Organic Tea" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <span class="text-[10px] font-bold text-blue-400 tracking-widest uppercase mb-2">Packaging</span>
+                    <h3 class="text-2xl font-bold text-white mb-1">Organic Tea</h3>
+                    <p class="text-xs text-zinc-300">Minimalist Packaging Design</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <!-- Contact Section -->
+<section id="contact" class="py-32 border-t border-zinc-200 dark:border-zinc-800 reveal">
+    <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-6xl mx-auto px-6">
+        
+        <!-- Grid Utama -->
+        <div class="grid md:grid-cols-2 gap-16">
+            
+            <!-- Kolom Kiri: Informasi & Maps -->
+            <div class="space-y-12">
+                <div>
+                    <h2 class="text-sm font-bold uppercase tracking-widest opacity-50 mb-6">Let's Connect</h2>
+                    <h3 class="text-5xl font-bold tracking-tighter leading-none mb-8">Ready to start <br/>your next project?</h3>
+                    <p class="text-lg opacity-70">Mari berkolaborasi. Kirimkan detail proyek Anda melalui formulir di samping, atau hubungi saya melalui email.</p>
+                </div>
+                
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest opacity-50 mb-4">Email Address</p>
+                    <a href="mailto:fairuzm941@gmail.com" class="text-2xl font-semibold hover:text-blue-600 transition-colors border-b border-zinc-900 dark:border-zinc-100">fairuzm941@gmail.com</a>
+                </div>
+
+                <!-- Google Maps (Masuk ke kolom kiri bawah) -->
+                <div class="w-full h-64 border border-zinc-200 dark:border-zinc-800 grayscale hover:grayscale-0 transition-all duration-700 dark:invert-[0.9] dark:hover:invert-0">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.337!2d112.576!3d-7.197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e77f0a6d5f7b8b7%3A0x67a99f1b2c3d4e5f!2sCerme%2C%20Gresik!5e0!3m2!1sid!2sid!4v1699999999999!5m2!1sid!2sid" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Formulir Kontak -->
+            <form action="#" method="POST" class="space-y-6">
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase tracking-widest opacity-50 mb-2">Nama</label>
+                        <input type="text" name="name" required class="w-full bg-zinc-100 dark:bg-zinc-900 border-none p-4 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase tracking-widest opacity-50 mb-2">Email</label>
+                        <input type="email" name="email" required class="w-full bg-zinc-100 dark:bg-zinc-900 border-none p-4 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest opacity-50 mb-2">Subjek</label>
+                    <input type="text" name="subject" class="w-full bg-zinc-100 dark:bg-zinc-900 border-none p-4 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all">
+                </div>
+
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest opacity-50 mb-2">Pesan Anda</label>
+                    <textarea name="message" rows="4" required class="w-full bg-zinc-100 dark:bg-zinc-900 border-none p-4 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-950 font-bold py-4 text-sm uppercase tracking-widest hover:bg-blue-600 transition-all">
+                    Kirim Pesan
+                </button>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+<footer class="py-12 border-t border-zinc-200 dark:border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-xs font-medium uppercase tracking-widest opacity-50">
+            &copy; 2026 M. Fairuz Nadhir Amrullah. All Rights Reserved.
+        </p>
+        <div class="flex gap-8">
+            <a href="https://www.instagram.com/vanxz207?igsh=ejNzejJhNmxlbTcy"  class="text-xs font-bold hover:text-blue-600 transition-colors">INSTAGRAM</a>
+            <a href="https://www.linkedin.com/in/m-fairuz-nadhir-amrullah-12345678/" class="text-xs font-bold hover:text-blue-600 transition-colors">LINKEDIN</a>
+            <a href="https://www.behance.net/vanxz207" class="text-xs font-bold hover:text-blue-600 transition-colors">BEHANCE</a>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
